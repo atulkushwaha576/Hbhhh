@@ -1,0 +1,6 @@
+{
+  "name": "NOT BATTLE",
+  "description": "NOT BATTLE - Professional Esports Tournament Platform with real Firebase Authentication, Wallet, UPI Deposits, and Match Join.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
